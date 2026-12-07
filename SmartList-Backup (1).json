@@ -1,0 +1,22 @@
+{
+  "products": {
+    "40624": {
+      "name": "Fresh Cucumber, Each",
+      "upc": "40624",
+      "price": 0.76
+    },
+    "850027702889": {
+      "name": "OLIPOP 6g Fiber Prebiotic Soda, Classic Root Beer, 12 fl oz, Single, Shelf Stable",
+      "upc": "850027702889",
+      "price": 2.28
+    },
+    "22000290434": {
+      "name": "Lifesaver Wintergreen 13 oz",
+      "upc": "22000290434",
+      "price": 4.97
+    }
+  },
+  "shoppingList": [],
+  "budget": 50,
+  "tax": 9.5
+}
